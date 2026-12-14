@@ -68,9 +68,9 @@ that's playing.
 
 | | |
 |---|---|
-| ![Home](docs/screenshots/home.jpg) | ![Player](docs/screenshots/player.jpg) |
+| ![Home](screenshots/home.jpg) | ![Player](screenshots/player.jpg) |
 | **Home** | **Full player** |
-| ![Library](docs/screenshots/library.jpg) | ![Dark theme](docs/screenshots/dark.jpg) |
+| ![Library](screenshots/library.jpg) | ![Dark theme](screenshots/dark.jpg) |
 | **Library** | **Dark theme** |
 
 **Demo video:** Not currently published.
